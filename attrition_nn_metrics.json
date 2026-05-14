@@ -1,0 +1,26 @@
+{
+  "accuracy": 0.747,
+  "precision": 0.17142857142857143,
+  "recall": 0.09782608695652174,
+  "f1_score": 0.1245674740484429,
+  "confusion_matrix": [
+    [
+      729,
+      87
+    ],
+    [
+      166,
+      18
+    ]
+  ],
+  "labels": [
+    "Se Queda",
+    "Se Va"
+  ],
+  "best_params": {
+    "learning_rate": "constant",
+    "hidden_layer_sizes": "(32, 16)",
+    "alpha": "0.01",
+    "activation": "tanh"
+  }
+}
